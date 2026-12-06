@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sách Bài Tập Điều Hòa Cảm Giác — Đánh Giá &amp; Tập Luyện Trực Tuyến</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <button type="button" class="brand" data-nav="overview" aria-label="Trang chủ Sách bài tập Điều hòa Cảm giác">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 3v18M3 12h18" opacity="0.45" />
+            <circle cx="12" cy="12" r="3" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Điều Hòa Cảm Giác</span>
+          <span class="brand-sub">Michael C. Abraham</span>
+        </span>
+      </button>
+
+      <nav class="primary-nav" aria-label="Điều hướng chính">
+        <button type="button" class="nav-btn is-active" data-nav="overview">
+          Tổng quan &amp; Lý thuyết
+        </button>
+        <button type="button" class="nav-btn" data-nav="test">
+          Bài Test Tiền Thẩm Định
+          <span class="nav-badge" id="nav-test-badge" hidden>0</span>
+        </button>
+        <button type="button" class="nav-btn" data-nav="training">
+          Mục Lục Tập Luyện
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-container">
+    <!-- VIEW 1: OVERVIEW & THEORY -->
+    <section id="view-overview" class="view-panel is-active" aria-labelledby="overview-heading">
+      <div class="hero-block">
+        <div class="hero-copy">
+          <h1 id="overview-heading" class="hero-title">
+            Chiến lược thực hành và bài tập điều hòa cảm giác
+          </h1>
+          <p class="hero-lead">
+            Phiên bản trực tuyến chuyển thể từ tài liệu <em>Sensory Integration Workbook</em> của Michael C. Abraham. Hỗ trợ giáo viên, chuyên viên trị liệu và phụ huynh thực hiện bảng kiểm tiền thẩm định 18 lĩnh vực, tổng hợp kết quả tức thì và tra cứu 12 chương bài tập vận động cảm giác.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-nav="test">
+              Làm bài test tiền thẩm định
+            </button>
+            <button type="button" class="btn btn-secondary" data-nav="training">
+              Mở mục lục tập luyện
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-index-card" aria-label="Cấu trúc tài liệu">
+          <h2 class="card-heading">Cấu trúc tài liệu trực tuyến</h2>
+          <ul class="structure-list">
+            <li>
+              <strong>18 lĩnh vực tiền thẩm định</strong>
+              <span>125 biểu hiện quan sát lâm sàng kèm phân loại mức độ và tổng hợp tự động.</span>
+            </li>
+            <li>
+              <strong>12 chương bài tập thực hành</strong>
+              <span>Hơn 600 hoạt động phân nhóm theo Tiền đình, Xúc giác, Tự cảm thụ bản thân, Thăng bằng.</span>
+            </li>
+            <li>
+              <strong>60 dụng cụ gợi ý &amp; chiến lược</strong>
+              <span>Hướng dẫn thiết lập không gian, chuẩn bị lớp học và các trường hợp can thiệp mẫu.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+
+      <div class="theory-workspace">
+        <div class="theory-tabs" role="tablist" aria-label="Nội dung lý thuyết">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-theory-tab="deficit">
+            Thiếu điều hòa cảm giác
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-theory-tab="strategy">
+            Chiến lược can thiệp
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-theory-tab="guidelines">
+            13 nguyên tắc chung
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-theory-tab="equipment">
+            60 dụng cụ gợi ý
+          </button>
+        </div>
+
+        <div id="theory-content" class="theory-content reading-prose"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: PRE-REFERRAL SCREENING TEST & RESULTS -->
+    <section id="view-test" class="view-panel" aria-labelledby="test-heading" hidden>
+      <div class="test-header-bar">
+        <div>
+          <h1 id="test-heading" class="section-title">
+            Bảng kiểm tiền thẩm định chức năng vận động
+          </h1>
+          <p class="section-desc">
+            Đánh dấu các biểu hiện quan sát được ở trẻ và chọn mức độ cho từng lĩnh vực. Dữ liệu được lưu tự động trên trình duyệt.
+          </p>
+        </div>
+        <div class="test-mode-switch" role="tablist" aria-label="Chế độ xem bài test">
+          <button type="button" class="mode-btn is-active" id="btn-mode-form" role="tab" aria-selected="true">
+            Làm bài kiểm tra
+          </button>
+          <button type="button" class="mode-btn" id="btn-mode-results" role="tab" aria-selected="false">
+            Tổng hợp kết quả
+            <span class="mode-count" id="results-flag-count">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- SUB-VIEW 2A: TEST FORM -->
+      <div id="test-form-container" class="test-layout">
+        <aside class="test-rail" aria-label="Danh sách 18 lĩnh vực">
+          <div class="rail-actions">
+            <button type="button" class="btn btn-sm btn-secondary" id="btn-fill-demo">
+              Điền dữ liệu mẫu
+            </button>
+            <button type="button" class="btn btn-sm btn-ghost" id="btn-reset-test">
+              Xóa làm lại
+            </button>
+          </div>
+          <div class="rail-progress">
+            <div class="progress-label">
+              <span>Đã ghi nhận biểu hiện</span>
+              <strong id="rail-checked-summary">0 / 125 mục</strong>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="rail-progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+          <nav class="domain-nav" id="domain-nav-list" aria-label="Chuyển nhanh lĩnh vực"></nav>
+        </aside>
+
+        <div class="test-main">
+          <div class="child-profile-card">
+            <h2 class="card-heading">Thông tin trẻ &amp; người đánh giá (tùy chọn)</h2>
+            <div class="profile-grid">
+              <label class="field">
+                <span>Họ tên trẻ</span>
+                <input type="text" id="child-name" placeholder="Ví dụ: Nguyễn Minh An" />
+              </label>
+              <label class="field">
+                <span>Ngày sinh / Tuổi</span>
+                <input type="text" id="child-dob" placeholder="Ví dụ: 6 tuổi" />
+              </label>
+              <label class="field">
+                <span>Lớp / Phòng</span>
+                <input type="text" id="child-class" placeholder="Ví dụ: Lớp 1A" />
+              </label>
+              <label class="field">
+                <span>Người đánh giá</span>
+                <input type="text" id="child-evaluator" placeholder="Giáo viên / Phụ huynh" />
+              </label>
+            </div>
+          </div>
+
+          <div id="test-domains-container" class="domains-stack"></div>
+
+          <div class="test-bottom-bar">
+            <div class="bottom-bar-info">
+              Đã đánh dấu <strong id="bottom-checked-count">0</strong> biểu hiện tại <strong id="bottom-flagged-domains">0</strong> lĩnh vực.
+            </div>
+            <button type="button" class="btn btn-primary" id="btn-view-results-bottom">
+              Xem tổng hợp kết quả
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUB-VIEW 2B: AGGREGATED RESULTS -->
+      <div id="test-results-container" class="results-layout" hidden>
+        <div class="results-toolbar no-print">
+          <button type="button" class="btn btn-secondary" id="btn-back-to-test">
+            Quay lại chỉnh sửa bài test
+          </button>
+          <div class="toolbar-right">
+            <button type="button" class="btn btn-primary" id="btn-print-report">
+              In báo cáo / Lưu PDF
+            </button>
+          </div>
+        </div>
+
+        <div id="report-sheet" class="report-sheet">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: ONLINE TRAINING MANUAL & TOC -->
+    <section id="view-training" class="view-panel" aria-labelledby="training-heading" hidden>
+      <div class="training-layout">
+        <aside class="training-sidebar" id="training-sidebar" aria-label="Mục lục các chương tập luyện">
+          <div class="sidebar-header">
+            <h2 id="training-heading" class="sidebar-title">Mục lục tập luyện</h2>
+            <button type="button" class="sidebar-close-mobile" id="btn-close-toc" aria-label="Đóng mục lục">Đóng</button>
+          </div>
+          <p class="sidebar-note" id="sidebar-flagged-hint" hidden>
+            Các chương có nhãn nổi bật là gợi ý từ kết quả bài test của bạn.
+          </p>
+          <nav class="chapter-toc" id="chapter-toc-list"></nav>
+        </aside>
+
+        <div class="training-reader">
+          <div class="reader-controls">
+            <button type="button" class="btn btn-sm btn-secondary mobile-toc-trigger" id="btn-open-toc">
+              Mục lục 12 chương
+            </button>
+            <div class="search-box">
+              <label for="exercise-search" class="sr-only">Tìm kiếm bài tập</label>
+              <input type="search" id="exercise-search" placeholder="Tìm bài tập, dụng cụ hoặc từ khóa (ví dụ: bóng, xích đu, đất nặn)..." />
+            </div>
+          </div>
+
+          <div class="modality-filters" id="modality-filters" role="group" aria-label="Lọc theo nhóm kỹ năng cảm giác"></div>
+
+          <article id="chapter-reader-content" class="reader-article"></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="footer-inner">
+      <p>
+        Nội dung dựa trên bản dịch tiếng Việt <em>Sách bài tập “Điều hòa cảm giác” (Sensory Integration Workbook)</em> — Tác giả: Michael C. Abraham.
+      </p>
+      <p class="footer-disclaimer">
+        Công cụ hỗ trợ sàng lọc ban đầu và tham khảo bài tập lớp học; không thay thế chẩn đoán y khoa hoặc đánh giá chuyên sâu của chuyên viên trị liệu cơ năng (OT).
+      </p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
